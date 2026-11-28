@@ -3,7 +3,7 @@
 
 # Olá! Eu sou Christian 👋
 
-### 💻 Desenvolvedor em formação | Estudante de ADS
+### 💻 Estudante de ADS em formação
 
 <img src="./assets/programador-neon (1).gif"
      width="320"
