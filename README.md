@@ -37,18 +37,6 @@
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" />
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ## 🎯 Objetivos
 
 - [ ] Aprofundar meus conhecimentos em Java.
@@ -58,12 +46,3 @@
 - [ ] Construir projetos cada vez melhores.
 - [ ] Transformar dados em informações acessíveis
 
----
-
-<div align="center">
-
-### 🚀 Sempre aprendendo, sempre evoluindo!
-
-<img src="https://komarev.com/ghpvc/?username=SEU-USUARIO&color=00D9FF&style=for-the-badge&label=VISUALIZACOES+DO+PERFIL" />
-
-</div>
